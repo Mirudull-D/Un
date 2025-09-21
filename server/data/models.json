@@ -1,0 +1,175 @@
+{
+  "children": [
+    {
+      "id": "child-1",
+      "name": "Emma Johnson",
+      "dateOfBirth": "2020-03-15",
+      "gender": "female",
+      "parentId": "parent-1",
+      "medicalHistory": {
+        "allergies": [
+          "peanuts"
+        ],
+        "chronicConditions": [],
+        "medications": []
+      },
+      "developmentMilestones": {
+        "physical": {
+          "height": 95,
+          "weight": 14.2,
+          "lastUpdated": "2024-01-15"
+        },
+        "cognitive": {
+          "milestones": [
+            "speaking in sentences",
+            "counting to 10"
+          ],
+          "lastUpdated": "2024-01-10"
+        }
+      },
+      "createdAt": "2024-01-01T00:00:00Z",
+      "updatedAt": "2024-01-15T00:00:00Z"
+    },
+    {
+      "id": "8a76f949-8de8-4452-b684-47cdbcccfb53",
+      "name": "Makeshhh....",
+      "dateOfBirth": "2025-09-11",
+      "gender": "male",
+      "parentId": "parent-1",
+      "medicalHistory": {
+        "allergies": [],
+        "chronicConditions": [],
+        "medications": []
+      },
+      "developmentMilestones": {
+        "physical": {
+          "height": 0,
+          "weight": 0,
+          "lastUpdated": "2025-09-20T20:55:20.651Z"
+        },
+        "cognitive": {
+          "milestones": [],
+          "lastUpdated": "2025-09-20T20:55:20.652Z"
+        }
+      },
+      "createdAt": "2025-09-20T20:55:20.652Z",
+      "updatedAt": "2025-09-20T20:55:20.652Z"
+    }
+  ],
+  "parents": [
+    {
+      "id": "parent-1",
+      "name": "Sarah Johnson",
+      "email": "sarah.johnson@email.com",
+      "phone": "+1234567890",
+      "preferences": {
+        "notifications": true,
+        "reminderFrequency": "daily",
+        "language": "en"
+      },
+      "createdAt": "2024-01-01T00:00:00Z"
+    }
+  ],
+  "healthRecords": [
+    {
+      "id": "record-1",
+      "childId": "child-1",
+      "type": "vaccination",
+      "title": "MMR Vaccine",
+      "date": "2024-01-20",
+      "status": "scheduled",
+      "notes": "Second dose of MMR vaccine",
+      "createdAt": "2024-01-01T00:00:00Z"
+    },
+    {
+      "id": "record-2",
+      "childId": "child-1",
+      "type": "checkup",
+      "title": "Annual Physical",
+      "date": "2024-02-15",
+      "status": "completed",
+      "notes": "Annual wellness checkup",
+      "createdAt": "2024-01-01T00:00:00Z",
+      "completedAt": "2025-09-20T20:59:27.733Z"
+    }
+  ],
+  "reminders": [
+    {
+      "id": "reminder-1",
+      "childId": "child-1",
+      "type": "medication",
+      "title": "Give vitamins",
+      "time": "08:00",
+      "frequency": "daily",
+      "isActive": true,
+      "lastTriggered": "2024-01-15T08:00:00Z",
+      "createdAt": "2024-01-01T00:00:00Z"
+    },
+    {
+      "id": "reminder-2",
+      "childId": "child-1",
+      "type": "appointment",
+      "title": "Doctor appointment",
+      "date": "2024-01-20",
+      "time": "14:00",
+      "isActive": true,
+      "createdAt": "2024-01-01T00:00:00Z"
+    }
+  ],
+  "carePlans": [
+    {
+      "id": "plan-1",
+      "childId": "child-1",
+      "title": "Nutrition Plan",
+      "description": "Age-appropriate nutrition guidelines",
+      "tasks": [
+        {
+          "id": "279e2620-7725-4494-bd0e-5abf6b368ac2",
+          "title": "Maintain consistent schedule",
+          "completed": false,
+          "dueDate": "2025-09-20"
+        },
+        {
+          "id": "5cc326b7-e150-4dbd-8ec7-a122e3eb4b8f",
+          "title": "Ensure adequate rest",
+          "completed": false,
+          "dueDate": "2025-09-21"
+        },
+        {
+          "id": "9c788d4f-0ea8-4fc0-8420-49658c841fc3",
+          "title": "Regular health checkups",
+          "completed": false,
+          "dueDate": "2025-09-27"
+        },
+        {
+          "id": "d4c97ff2-2d69-4529-9eda-b8cd046c4c09",
+          "title": "Monitor growth",
+          "completed": false,
+          "dueDate": "2025-09-28"
+        }
+      ],
+      "createdAt": "2024-01-01T00:00:00Z",
+      "updatedAt": "2025-09-20T20:59:33.649Z"
+    }
+  ],
+  "aiInsights": [
+    {
+      "id": "insight-1",
+      "childId": "child-1",
+      "type": "development",
+      "title": "Language Development Progress",
+      "content": "Emma is showing excellent language development. Consider introducing more complex vocabulary through reading.",
+      "confidence": 0.85,
+      "createdAt": "2024-01-15T00:00:00Z"
+    },
+    {
+      "id": "b0f7eee7-c5d0-49a8-a056-b9f3b8fcfe4d",
+      "childId": "child-1",
+      "type": "personalized_tip",
+      "title": "Personalized Health Tip",
+      "content": "Continue providing love, care, and attention to your child's development.",
+      "confidence": 0.85,
+      "createdAt": "2025-09-20T20:54:19.227Z"
+    }
+  ]
+}
